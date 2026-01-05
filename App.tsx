@@ -245,7 +245,7 @@ const App: React.FC = () => {
         </div>
       </main>
 
-      <footer className="mt-20 flex flex-col items-center gap-10 opacity-60">
+      <footer className="mt-20 flex flex-col items-center gap-6 opacity-60">
         <div className="flex flex-wrap items-center justify-center gap-16">
           <div className="flex items-center gap-3">
              <Brain className="w-10 h-10 text-sky-400" />
@@ -254,6 +254,13 @@ const App: React.FC = () => {
                <span className="text-[8px] font-mono text-sky-500/70 uppercase tracking-widest">Grounded Node Logic Active</span>
              </div>
           </div>
+        </div>
+        
+        <div className="flex flex-col items-center gap-2">
+          <div className="h-px w-12 bg-slate-800"></div>
+          <span className="text-[9px] font-mono text-slate-500 uppercase tracking-[0.4em] font-black">
+            Design by <span className="text-sky-500/80">S.M. Ibrahim</span>
+          </span>
         </div>
       </footer>
     </div>
